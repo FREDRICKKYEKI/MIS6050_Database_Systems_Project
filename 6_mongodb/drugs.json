@@ -1,0 +1,110 @@
+[
+  {
+    "_id": 10223,
+    "drugNo": 10223,
+    "drugName": "Morphine",
+    "description": "Pain Killer",
+    "dosage": "10mg/ml",
+    "quantityInStock": 120,
+    "reorderLevel": 100
+  },
+  {
+    "_id": 10334,
+    "drugNo": 10334,
+    "drugName": "Tetracycline",
+    "description": "Antibiotic",
+    "dosage": "0.5mg/ml",
+    "quantityInStock": 85,
+    "reorderLevel": 90
+  },
+  {
+    "_id": 10401,
+    "drugNo": 10401,
+    "drugName": "Amoxicillin",
+    "description": "Antibiotic",
+    "dosage": "250mg",
+    "quantityInStock": 200,
+    "reorderLevel": 80
+  },
+  {
+    "_id": 10455,
+    "drugNo": 10455,
+    "drugName": "Ibuprofen",
+    "description": "Anti-inflammatory",
+    "dosage": "400mg",
+    "quantityInStock": 150,
+    "reorderLevel": 70
+  },
+  {
+    "_id": 10512,
+    "drugNo": 10512,
+    "drugName": "Paracetamol",
+    "description": "Analgesic / Antipyretic",
+    "dosage": "500mg",
+    "quantityInStock": 300,
+    "reorderLevel": 120
+  },
+  {
+    "_id": 10620,
+    "drugNo": 10620,
+    "drugName": "Aspirin",
+    "description": "Antiplatelet",
+    "dosage": "75mg",
+    "quantityInStock": 180,
+    "reorderLevel": 80
+  },
+  {
+    "_id": 10708,
+    "drugNo": 10708,
+    "drugName": "Metformin",
+    "description": "Antidiabetic",
+    "dosage": "500mg",
+    "quantityInStock": 95,
+    "reorderLevel": 100
+  },
+  {
+    "_id": 10833,
+    "drugNo": 10833,
+    "drugName": "Lisinopril",
+    "description": "ACE Inhibitor",
+    "dosage": "10mg",
+    "quantityInStock": 110,
+    "reorderLevel": 60
+  },
+  {
+    "_id": 10940,
+    "drugNo": 10940,
+    "drugName": "Omeprazole",
+    "description": "Proton Pump Inhibitor",
+    "dosage": "20mg",
+    "quantityInStock": 140,
+    "reorderLevel": 70
+  },
+  {
+    "_id": 11015,
+    "drugNo": 11015,
+    "drugName": "Salbutamol",
+    "description": "Bronchodilator",
+    "dosage": "100mcg",
+    "quantityInStock": 75,
+    "reorderLevel": 80
+  },
+  {
+    "_id": 11122,
+    "drugNo": 11122,
+    "drugName": "Warfarin",
+    "description": "Anticoagulant",
+    "dosage": "5mg",
+    "quantityInStock": 60,
+    "reorderLevel": 50
+  },
+  {
+    "_id": 11250,
+    "drugNo": 11250,
+    "drugName": "Insulin Glargine",
+    "description": "Long-acting Insulin",
+    "dosage": "100units/ml",
+    "quantityInStock": 40,
+    "reorderLevel": 50
+  }
+]

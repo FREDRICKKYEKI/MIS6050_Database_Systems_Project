@@ -1,0 +1,23 @@
+[
+  { "_id": "B1", "bedNo": "B1", "wardNo": "Ward11" },
+  { "_id": "B2", "bedNo": "B2", "wardNo": "Ward11" },
+  { "_id": "B3", "bedNo": "B3", "wardNo": "Ward11" },
+  { "_id": "B4", "bedNo": "B4", "wardNo": "Ward11" },
+  { "_id": "B5", "bedNo": "B5", "wardNo": "Ward11" },
+  { "_id": "C1", "bedNo": "C1", "wardNo": "Ward12" },
+  { "_id": "C2", "bedNo": "C2", "wardNo": "Ward12" },
+  { "_id": "C3", "bedNo": "C3", "wardNo": "Ward12" },
+  { "_id": "C4", "bedNo": "C4", "wardNo": "Ward12" },
+  { "_id": "G1", "bedNo": "G1", "wardNo": "Ward14" },
+  { "_id": "G2", "bedNo": "G2", "wardNo": "Ward14" },
+  { "_id": "G3", "bedNo": "G3", "wardNo": "Ward14" },
+  { "_id": "G4", "bedNo": "G4", "wardNo": "Ward14" },
+  { "_id": "G5", "bedNo": "G5", "wardNo": "Ward14" },
+  { "_id": "P1", "bedNo": "P1", "wardNo": "Ward15" },
+  { "_id": "P2", "bedNo": "P2", "wardNo": "Ward15" },
+  { "_id": "P3", "bedNo": "P3", "wardNo": "Ward15" },
+  { "_id": "S1", "bedNo": "S1", "wardNo": "Ward18" },
+  { "_id": "S2", "bedNo": "S2", "wardNo": "Ward18" },
+  { "_id": "S3", "bedNo": "S3", "wardNo": "Ward18" },
+  { "_id": "S4", "bedNo": "S4", "wardNo": "Ward18" }
+]

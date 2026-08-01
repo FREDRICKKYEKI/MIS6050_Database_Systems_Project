@@ -1,0 +1,27 @@
+[
+  {
+    "_id": "Ward11",
+    "wardNo": "Ward11",
+    "wardName": "Orthopaedic"
+  },
+  {
+    "_id": "Ward12",
+    "wardNo": "Ward12",
+    "wardName": "Cardiology"
+  },
+  {
+    "_id": "Ward14",
+    "wardNo": "Ward14",
+    "wardName": "General Medicine"
+  },
+  {
+    "_id": "Ward15",
+    "wardNo": "Ward15",
+    "wardName": "Paediatrics"
+  },
+  {
+    "_id": "Ward18",
+    "wardNo": "Ward18",
+    "wardName": "Surgical"
+  }
+]

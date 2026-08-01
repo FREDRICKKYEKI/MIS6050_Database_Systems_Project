@@ -1,0 +1,100 @@
+[
+  {
+    "_id": "P10034",
+    "patientNo": "P10034",
+    "patientName": "Robert MacDonald",
+    "wardNo": "Ward11",
+    "bedNo": "B4"
+  },
+  {
+    "_id": "P10041",
+    "patientNo": "P10041",
+    "patientName": "Amina Otieno",
+    "wardNo": "Ward11",
+    "bedNo": "B1"
+  },
+  {
+    "_id": "P10052",
+    "patientNo": "P10052",
+    "patientName": "James Chen",
+    "wardNo": "Ward11",
+    "bedNo": "B2"
+  },
+  {
+    "_id": "P10063",
+    "patientNo": "P10063",
+    "patientName": "Grace Mwangi",
+    "wardNo": "Ward11",
+    "bedNo": "B5"
+  },
+  {
+    "_id": "P11012",
+    "patientNo": "P11012",
+    "patientName": "David Okello",
+    "wardNo": "Ward12",
+    "bedNo": "C1"
+  },
+  {
+    "_id": "P11028",
+    "patientNo": "P11028",
+    "patientName": "Sarah Patel",
+    "wardNo": "Ward12",
+    "bedNo": "C3"
+  },
+  {
+    "_id": "P11035",
+    "patientNo": "P11035",
+    "patientName": "Michael Brown",
+    "wardNo": "Ward12",
+    "bedNo": "C4"
+  },
+  {
+    "_id": "P12007",
+    "patientNo": "P12007",
+    "patientName": "Helen Kariuki",
+    "wardNo": "Ward14",
+    "bedNo": "G1"
+  },
+  {
+    "_id": "P12019",
+    "patientNo": "P12019",
+    "patientName": "Peter Njoroge",
+    "wardNo": "Ward14",
+    "bedNo": "G3"
+  },
+  {
+    "_id": "P12044",
+    "patientNo": "P12044",
+    "patientName": "Fatima Hassan",
+    "wardNo": "Ward14",
+    "bedNo": "G5"
+  },
+  {
+    "_id": "P13002",
+    "patientNo": "P13002",
+    "patientName": "Leo Wambua",
+    "wardNo": "Ward15",
+    "bedNo": "P1"
+  },
+  {
+    "_id": "P13011",
+    "patientNo": "P13011",
+    "patientName": "Maya Singh",
+    "wardNo": "Ward15",
+    "bedNo": "P2"
+  },
+  {
+    "_id": "P14008",
+    "patientNo": "P14008",
+    "patientName": "Thomas Ochieng",
+    "wardNo": "Ward18",
+    "bedNo": "S1"
+  },
+  {
+    "_id": "P14021",
+    "patientNo": "P14021",
+    "patientName": "Claire Dubois",
+    "wardNo": "Ward18",
+    "bedNo": "S3"
+  }
+]
